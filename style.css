@@ -1,0 +1,33 @@
+:root {
+    --main-blue: #003399; 
+}
+
+body {
+    font-family: 'Georgia', serif;
+    color: #333;
+}
+
+.text-primary { color: var(--main-blue) !important; }
+.btn-primary { background-color: var(--main-blue); border: none; }
+.btn-primary:hover { background-color: #002266; }
+
+#hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0,51,153,0.5), rgba(0,51,153,0.5)), 
+                url('https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&q=80&w=1500') center/cover;
+}
+
+.card {
+    transition: transform 0.3s ease;
+    border: none;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card-img-top {
+    height: 250px;
+    object-fit: contain;
+    padding: 20px;
+}
